@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#180d16">
+  <title>Para Sofía ❤️</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Great+Vibes&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient"></div>
+  <main class="scene">
+    <p class="eyebrow">UNA CARTA PARA TI</p>
+    <h1>Hay algo que quiero decirte...</h1>
+    <p class="hint" id="hint">Toca el sobre para abrirlo</p>
+
+    <button class="envelope-wrap" id="openButton" aria-label="Abrir la carta">
+      <div class="envelope" id="envelope">
+        <div class="letter-preview">
+          <span class="letter-title">Para Sofía</span>
+          <span class="letter-heart">♥</span>
+        </div>
+        <div class="envelope-back"></div>
+        <div class="envelope-front"></div>
+        <div class="flap"></div>
+        <div class="seal">♥</div>
+      </div>
+    </button>
+
+    <article class="letter" id="letter" aria-hidden="true">
+      <div class="paper">
+        <div class="paper-top">Para Sofía <span>♥</span></div>
+        <div class="poem" id="poem">
+          <p>No sé en qué momento comenzó,<br>
+          ni tampoco qué fue lo que pasó,<br>
+          pero entre tantas personas que he conocido,<br>
+          algo de ti ha llamado mi atención.</p>
+
+          <p>No quiero prometerte el cielo,<br>
+          ni decirte que todo será perfecto,<br>
+          solo quiero tener la oportunidad<br>
+          de conocerte más allá de lo superficial.</p>
+
+          <p>Quiero conocer tus sueños,<br>
+          tus miedos y tus pensamientos,<br>
+          saber qué te hace sonreír<br>
+          y qué guardas en silencio por dentro.</p>
+
+          <p>No sé qué nos tenga preparado el destino,<br>
+          ni quiero apresurar lo que pueda suceder,<br>
+          pero si me preguntas qué es lo que quiero,<br>
+          la respuesta es que te quiero conocer.</p>
+
+          <p>No busco algo pasajero,<br>
+          ni una historia para olvidar mañana,<br>
+          si voy a acercarme a tu corazón,<br>
+          es porque mi intención es algo más que palabras.</p>
+
+          <p>Así que no te prometo un cuento de hadas,<br>
+          pero sí sinceridad en cada paso que dé.<br>
+          Y si tú también quieres descubrirlo,<br>
+          me gustaría que lo intentáramos… poco a poco. ❤️</p>
+        </div>
+        <div class="signature">Con cariño.</div>
+        <button class="close-button" id="closeButton">Cerrar la carta</button>
+      </div>
+    </article>
+    <p class="footer">Hecho con sinceridad. <span>♥</span></p>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
